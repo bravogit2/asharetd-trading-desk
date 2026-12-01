@@ -1,0 +1,14 @@
+name = "ashare-executive-desk"
+main = "src/worker.js"
+compatibility_date = "2026-11-29"
+
+[[kv_namespaces]]
+binding = "TRADING_DESK_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+[triggers]
+crons = [
+  "40 1 * * 1-5",
+  "45 6 * * 1-5",
+  "5 7 * * 1-5"
+]

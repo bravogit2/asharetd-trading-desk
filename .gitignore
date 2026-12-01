@@ -1,0 +1,8 @@
+.wrangler/
+node_modules/
+.dev.vars
+*.log
+__pycache__/
+account.json
+trades.csv
+report.md
